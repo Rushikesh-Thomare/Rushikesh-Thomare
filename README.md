@@ -22,9 +22,21 @@
 ---
 
 ## 💡 About Me  
-💼 Passionate **Java FullStack Developer** with an enthusiasm for learning new technologies.  
-🔍 Skilled in Java, Spring Boot, Hibernate, MySQL, and more.  
-📚 Currently diving deeper into **Web Development**, **Java Frameworks**, and **API Development**.
+• Full Stack Developer with expertise in Java, Python, and front-end technologies.
+
+• Proficient in building scalable applications using
+Spring, Spring Boot, and RESTful APs.
+
+• Skilled in HTML5, CSS, Reacts AngularJs, and JavaScript for creating visually appealing user interfaces.
+
+• Experienced in working with databases such as MySQL and MongoDB.
+
+• Well-versed in CI/CD methodologies, Jenkins, Docker, and Kubernetes.
+
+• Committed to delivering high-quality code and exceptional user experiences.
+
+•Strong problem-solving skills and adaptability to new technologies.
+
 
 ---
 
