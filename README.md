@@ -4,7 +4,7 @@
 
 ---
 
-# <p align="center">Rushikesh Thomre</p>
+# <p align="center">Rushikesh Thomare</p>
 
 <p align="center">
   <strong>👨‍💻 Java FullStack Developer | Java Enthusiast | Digital Explorer</strong>
