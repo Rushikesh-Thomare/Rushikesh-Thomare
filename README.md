@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/rushikesh-thomre/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:er.rushikeshthomare@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Rushikesh-Thomre&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Rushikesh-Thomare&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
@@ -73,8 +73,8 @@ I am a Full Stack Developer with expertise in Java, Python and modern front-end 
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rushikesh-Thomre&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=Rushikesh-Thomre&theme=tokyonight" alt="GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Rushikesh-Thomare&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=Rushikesh-Thomare&theme=tokyonight" alt="GitHub streak" />
 </p>
 
 ---
