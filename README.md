@@ -1,11 +1,9 @@
-<h1 align="center">Rushikesh Thomare</h1>
-
 <p align="center">
-  <strong>Java Full Stack Developer</strong>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=Rushikesh%20Thomare&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Java%20Full%20Stack%20Developer&descAlignY=62" width="100%" alt="Rushikesh Thomare, Java Full Stack Developer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?size=22&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+scalable+applications+with+Java+and+Spring+Boot;Designing+clean+REST+APIs+and+intuitive+interfaces" alt="Building scalable applications with Java and Spring Boot" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=0E75B6&center=true&vCenter=true&width=700&lines=Java+%7C+Spring+Boot+%7C+REST+APIs;React+%7C+AngularJS+%7C+JavaScript;Docker+%7C+Kubernetes+%7C+Jenkins;Python+%7C+SQL+%7C+Power+BI" alt="Java, React, DevOps and data skills" />
 </p>
 
 <p align="center">
@@ -16,19 +14,44 @@
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I am a Full Stack Developer with expertise in Java, Python and modern front-end technologies. I enjoy turning complex problems into reliable, maintainable software with a great user experience.
+I am a **Full Stack Developer** with expertise in Java, Python and modern front-end technologies. I enjoy turning complex problems into reliable, maintainable software that people find easy to use. My work spans back-end services, user interfaces, databases and delivery pipelines.
 
-- **Back end:** Scalable applications and RESTful APIs with Spring and Spring Boot
-- **Front end:** Engaging interfaces with HTML5, CSS3, JavaScript, React and AngularJS
-- **Databases:** MySQL, PostgreSQL and MongoDB
-- **DevOps:** CI/CD practices with Jenkins, Docker and Kubernetes
-- **Approach:** Strong problem-solving skills, commitment to code quality and quick adaptation to new technologies
+```java
+public class Developer {
+    String name      = "Rushikesh Thomare";
+    String role      = "Java Full Stack Developer";
+    String[] backend = {"Spring", "Spring Boot", "Hibernate", "REST APIs"};
+    String[] front   = {"HTML5", "CSS3", "JavaScript", "React", "AngularJS"};
+    String[] data    = {"MySQL", "PostgreSQL", "MongoDB", "Power BI"};
+    String[] devOps  = {"CI/CD", "Jenkins", "Docker", "Kubernetes"};
+}
+```
 
 ---
 
-## Tech Stack
+## 🚀 What I Do
+
+| Area | Focus |
+| --- | --- |
+| ⚙️ **Back End** | Scalable applications and RESTful APIs with Spring Boot |
+| 🎨 **Front End** | Clean, engaging user interfaces |
+| 🗄️ **Databases** | Working with relational and document databases |
+| 🔁 **DevOps** | CI/CD practices and containerised deployment |
+| 📊 **Data** | Analysis and visualisation with Python, Excel and Power BI |
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,python,php,html,css,js,react,angular,mysql,postgres,mongodb,docker,kubernetes,jenkins,git,github,eclipse,vscode&perline=10" alt="Tech stack icons" />
+</p>
+
+<details>
+<summary><b>View the full list</b></summary>
+<br>
 
 **Languages and Frameworks**
 
@@ -68,17 +91,56 @@ I am a Full Stack Developer with expertise in Java, Python and modern front-end 
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+</details>
+
 ---
 
-## GitHub Stats
+## 💡 How I Work
+
+- **Quality first:** I aim for readable, maintainable code.
+- **Problem solving:** I break complex requirements into clear, practical steps.
+- **User focus:** I care about the experience as much as the implementation.
+- **Adaptability:** I pick up new tools and technologies quickly.
+
+---
+
+## 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rushikesh-Thomare&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=Rushikesh-Thomare&theme=tokyonight" alt="GitHub streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rushikesh-Thomare&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushikesh-Thomare&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Rushikesh-Thomare&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh-Thomare&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 ---
 
+## 🐍 Contribution Snake
+
 <p align="center">
-  <em>Open to collaboration and new opportunities. Let's connect!</em>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rushikesh-Thomare/Rushikesh-Thomare/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Rushikesh-Thomare/Rushikesh-Thomare/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  </picture>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to collaboration and new opportunities. Feel free to reach out about Java, full stack development or data projects.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rushikesh-thomre/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:er.rushikeshthomare@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=110&section=footer" width="100%" alt="" />
 </p>
